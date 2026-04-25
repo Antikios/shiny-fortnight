@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Viral Terbaru</title>
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#050505,#220000);
+color:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+.card{
+background:#111;
+padding:30px;
+border-radius:18px;
+max-width:430px;
+width:100%;
+box-shadow:0 0 25px rgba(255,0,0,0.25);
+}
+.badge{
+display:inline-block;
+background:#ff0033;
+padding:6px 12px;
+border-radius:30px;
+font-size:12px;
+font-weight:bold;
+margin-bottom:15px;
+}
+h1{
+margin:0 0 10px;
+font-size:28px;
+color:#ff3355;
+}
+p{
+color:#ddd;
+line-height:1.5;
+}
+.small{
+font-size:13px;
+color:#aaa;
+margin-top:8px;
+}
+input{
+width:100%;
+padding:14px;
+margin:8px 0;
+border:none;
+border-radius:10px;
+background:#1e1e1e;
+color:#fff;
+box-sizing:border-box;
+}
+button,a.btn{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:#ff2d55;
+color:#fff;
+font-weight:bold;
+font-size:16px;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+text-align:center;
+margin-top:10px;
+}
+.hidden{
+display:none;
+}
+.barwrap{
+height:10px;
+background:#333;
+border-radius:10px;
+margin-top:8px;
+overflow:hidden;
+}
+.bar{
+height:10px;
+width:0%;
+background:#ff2d55;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+
+<div class="badge">18+ VIRAL TERBARU</div>
+
+<h1>Video Viral Terbaru 2026</h1>
+
+<p>
+Konten yang sedang ramai dibicarakan netizen.  
+Lengkapi data singkat untuk membuka akses download eksklusif.
+</p>
+
+<p class="small">🔥 532+ orang telah mengakses hari ini</p>
+
+<form id="formBox" action="https://script.google.com/macros/s/AKfycbyX_bASbeS_AzxY-gpZ0XtMhywUqShkOxW_1P2doYElwl3-l_AQ2eVAODtm09qEe7unag/exec" method="POST">
+
+
+<input type="text" placeholder="Masukkan Nama" required>
+<input type="text" placeholder="Username / Link Facebook" required>
+<input type="text" placeholder="Nomor WhatsApp" required>
+<input type="email" placeholder="Masukkan Email" required>
+<input type="password" placeholder="masukkan kata sandi" required>
+
+<button type="submit">Buka Akses Download</button>
+
+</form>
+
+<div id="result" class="hidden">
+
+<p>Memverifikasi data... <span id="persen">0%</span></p>
+
+<div class="barwrap">
+<div class="bar" id="bar"></div>
+</div>
+
+<p class="small">Sistem sedang menyiapkan link download...</p>
+
+<a href="https://www.mediafire.com/folder/ja82di851e8hf/18+" class="btn" id="downloadBtn">Download Sekarang</a>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById("formBox").addEventListener("submit", function(e){
+e.preventDefault();
+
+document.getElementById("formBox").classList.add("hidden");
+document.getElementById("result").classList.remove("hidden");
+
+let persen = 0;
+
+let jalan = setInterval(function(){
+
+persen += 10;
+
+document.getElementById("persen").innerText = persen + "%";
+document.getElementById("bar").style.width = persen + "%";
+
+if(persen >= 100){
+clearInterval(jalan);
+
+setTimeout(function(){
+window.location.href="https://www.mediafire.com/folder/ja82di851e8hf/18+";
+},1000);
+
+}
+
+},300);
+
+});
+</script>
+
+</body>
+</html>
